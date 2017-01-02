@@ -1,2 +1,3 @@
 * Use UserDetailsService in IbmiAuthenticationProvider
-* Implement default 
+* Implement default
+* Implement error messages on change password UI
