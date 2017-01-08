@@ -1,3 +1,5 @@
 [x] Use UserDetailsService in IbmiAuthenticationProvider
+
 [ ] Implement default authorization
+
 [x] Implement error messages on change password UI
